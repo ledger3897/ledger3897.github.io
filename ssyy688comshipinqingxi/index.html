@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ssyy688com视频_ssyy688com视频高清播放_ssyy688com视频在线观看</title>
+<meta name="description" content="ssyy688com视频是专注短视频内容聚合与高清观看体验的品牌网站，提供分类浏览、内容筛选与社区互动，让每一次观看都清晰流畅。">
+<meta name="keywords" content="ssyy688com视频,高清视频,在线观看,短视频,视频播放">
+<link rel="canonical" href="https://www.ssyy688com-video.example/">
+<meta property="og:title" content="ssyy688com视频_高清播放与内容聚合">
+<meta property="og:description" content="ssyy688com视频品牌官方网站，聚合高清视频内容，分类清晰，观看流畅。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#134a9e;
+  --accent:#00b3a4;
+  --ink:#182230;
+  --ink-soft:#48566b;
+  --line:#dfe6f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(90deg,var(--brand-deep),var(--brand),var(--accent));color:#fff;font-size:.86rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.3px}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.5px}
+nav.menu ul{display:flex;gap:1.4rem;font-size:.94rem}
+nav.menu a{padding:.35rem .1rem;border-bottom:2px solid transparent;color:var(--ink-soft);font-weight:500}
+nav.menu a:hover,nav.menu a:focus{border-color:var(--brand);color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.search-box input{border:0;outline:0;padding:.48rem .9rem;font-size:.88rem;width:170px;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:.5rem .95rem;cursor:pointer;font-size:.86rem}
+.search-box button:hover{background:var(--brand-deep)}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .7rem;font-size:1.05rem;cursor:pointer}
+.search-tip{font-size:.82rem;color:var(--accent);margin-top:.3rem;display:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1000px 420px at 88% -10%,rgba(0,179,164,.20),transparent 60%),
+  radial-gradient(800px 400px at 6% 110%,rgba(31,111,235,.18),transparent 60%),
+  #eef4fe;
+  padding:4.2rem 0 4.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:rgba(0,179,164,.35);border-radius:4px}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-soft);font-size:1.02rem;max-width:34em}
+.hero-cta{display:flex;gap:.9rem;margin-top:1.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.84rem;color:var(--ink-soft)}
+.hero-card{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line)}
+.hero-card .thumb{border-radius:14px;overflow:hidden}
+.hero-card .meta{padding:.9rem .35rem .2rem}
+.hero-card .meta h3{font-size:1rem}
+.hero-card .meta p{font-size:.84rem;color:var(--ink-soft)}
+.live-dot{display:inline-flex;align-items:center;gap:.4rem;font-size:.76rem;color:#c0392b;font-weight:600}
+.live-dot::before{content:"";width:8px;height:8px;border-radius:50%;background:#e74c3c;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+
+/* 通用 section */
+section.block{padding:4rem 0}
+.sec-head{max-width:46em;margin-bottom:2.2rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.4rem 0 .7rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 分类标签筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;transition:.18s;font-weight:500}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,111,235,.25)}
+
+/* 视频卡片网格 */
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d7f0}
+.vcard .cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde6f4}
+.vcard .cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.vcard:hover .cover img{transform:scale(1.05)}
+.vcard .dur{position:absolute;right:.6rem;bottom:.6rem;background:rgba(15,25,40,.78);color:#fff;font-size:.72rem;padding:.12rem .5rem;border-radius:6px}
+.vcard .body{padding:1rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.vcard .tag{font-size:.72rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.vcard h3{font-size:1rem;line-height:1.5}
+.vcard p{font-size:.85rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#77859b;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{background:transparent;border:0;color:#77859b;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;padding:.15rem .3rem;border-radius:6px;transition:.18s}
+.like-btn:hover{color:var(--brand)}
+.like-btn.on{color:#e0447c;font-weight:700}
+.empty{display:none;padding:2.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 关于/介绍两栏 */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem;font-size:.97rem}
+.about-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.about-list li{display:flex;gap:.8rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.about-list .ico{flex:0 0 34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:700}
+.about-list b{font-size:.93rem}
+.about-list span{font-size:.83rem;color:var(--ink-soft);display:block}
+.about-visual{position:relative}
+.about-visual img{border-radius:20px;box-shadow:var(--shadow)}
+.badge-float{position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1.1rem;box-shadow:var(--shadow)}
+.badge-float b{color:var(--brand);font-size:1.2rem;display:block}
+.badge-float span{font-size:.78rem;color:var(--ink-soft)}
+
+/* 数据/资讯卡 */
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;transition:.2s}
+.info-card:hover{border-color:#bfd2ee;box-shadow:var(--shadow)}
+.info-card h3{font-size:.98rem;margin-bottom:.45rem}
+.info-card p{font-size:.86rem;color:var(--ink-soft)}
+.info-card .num{font-size:1.7rem;font-weight:800;color:var(--brand-deep)}
+
+/* 时间线 */
+.timeline{position:relative;margin-left:.6rem;border-left:2px solid var(--line);padding-left:1.6rem;display:grid;gap:1.5rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-2.15rem;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.14)}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.88rem;color:var(--ink-soft)}
+
+/* 文章/点评 */
+.post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.2s}
+.post:hover{box-shadow:var(--shadow);border-color:#c7d7f0}
+.post .ptag{font-size:.74rem;font-weight:700;color:var(--accent);letter-spacing:1.4px}
+.post h3{font-size:1.05rem;margin:.35rem 0 .5rem}
+.post p{font-size:.9rem;color:var(--ink-soft)}
+.post .ops{display:flex;gap:.8rem;margin-top:.8rem;align-items:center}
+.mini{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft)}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.saved{background:rgba(0,179,164,.12);border-color:var(--accent);color:#0a7c72;font-weight:700}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .fx{transition:.25s;color:var(--brand)}
+.faq-item.open .fx{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.9rem}
+.faq-a div{padding:0 1.15rem 1.05rem}
+
+/* CTA 区 */
+.cta{background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--accent));border-radius:24px;color:#fff;padding:clamp(2rem,5vw,3.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin-bottom:.7rem}
+.cta p{opacity:.92;font-size:.95rem;max-width:36em}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn-ghost:hover{background:transparent;color:#fff}
+.cta .btn-primary{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.6);box-shadow:none}
+.cta .btn-primary:hover{background:rgba(255,255,255,.26)}
+
+/* 页脚 */
+footer.site{background:#111d2e;color:#b9c6d8;padding:3.2rem 0 1.6rem;margin-top:4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+footer.site p,footer.site li{font-size:.85rem;line-height:1.9}
+footer.site li a{color:#b9c6d8}
+footer.site li a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8798ae}
+.foot-tools{display:flex;gap:.6rem;flex-wrap:wrap}
+.foot-tools button{background:rgba(255,255,255,.08);color:#dbe6f4;border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.34rem .8rem;font-size:.78rem;cursor:pointer}
+.foot-tools button:hover{background:rgba(255,255,255,.18);color:#fff}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* Toast 与弹层 */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#132033;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,20,32,.55);display:none;place-items:center;padding:1.2rem;z-index:300}
+.modal.show{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal-card h3{font-size:1.1rem;margin-bottom:.6rem}
+.modal-card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-card .field{display:grid;gap:.6rem;margin-bottom:1rem}
+.modal-card input,.modal-card textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;font-family:inherit;outline:0}
+.modal-card input:focus,.modal-card textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.modal-ops{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .info-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr;gap:2rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .post-grid{grid-template-columns:1fr}
+  .search-box input{width:130px}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(24,34,48,.1);display:none}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.menu li{border-bottom:1px solid var(--line)}
+  nav.menu li:last-child{border-bottom:0}
+  nav.menu a{display:block;padding:.85rem 1.4rem}
+  .nav-tools{gap:.4rem}
+  .search-box input{width:104px;padding:.42rem .6rem;font-size:.82rem}
+  .search-box button{padding:.45rem .7rem;font-size:.8rem}
+  .hero{padding:2.6rem 0 3rem}
+  section.block{padding:2.8rem 0}
+  .vgrid{grid-template-columns:1fr}
+  .info-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>ssyy688com视频 · 高清内容聚合与观看体验平台</span>
+    <span>内容每日更新 · 画面清晰流畅 · 多端自适应</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="ssyy688com视频 首页">
+      <span class="mark" aria-hidden="true">Ss</span>
+      <span>ssyy688com视频<small>SSYY688COM VIDEO</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">内容精选</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#news">内容资讯</a></li>
+        <li><a href="#review">观看笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索内容关键词" aria-label="搜索站内内容">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <p class="search-tip" id="searchTip"></p>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="sec-head eyebrow" style="margin-bottom:.5rem">高清视频 · 分类聚合 · 流畅观看</p>
+        <h1>ssyy688com视频：清晰、有序、好用的高清内容聚合站</h1>
+        <p class="lead">ssyy688com视频围绕清晰的画面、顺畅的播放与有序的内容分类构建观看体验。无论你偏好短片资讯、深度记录还是生活影像，都能在这里按主题快速找到想看的内容，并在多端设备上保持一致的浏览节奏。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#gallery">浏览内容精选 →</a>
+          <a class="btn btn-ghost" href="#about">了解平台特点</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8000+</b><span>收录内容条目</span></div>
+          <div><b>12</b><span>内容分类栏目</span></div>
+          <div><b>99.6%</b><span>播放稳定体验</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐内容">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?auto=format&fit=crop&w=900&q=70" alt="ssyy688com视频本周推荐：城市夜景短片拍摄画面" loading="lazy">
+        </div>
+        <div class="meta">
+          <p class="live-dot">本周推荐</p>
+          <h3>城市夜色短片集：光影中的街头叙事</h3>
+          <p>以长镜头记录夜晚街区的节奏感，画面细节清晰，适合在大屏设备上安静观看。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 内容精选 -->
+  <section class="block" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Content Selection</p>
+        <h2>ssyy688com视频内容精选</h2>
+        <p>按主题标签筛选你感兴趣的内容，卡片会即时更新。每一档内容都配有说明与时长提示，方便你先判断再决定是否观看。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="city">城市影像</button>
+        <button class="chip" data-cat="nature">自然记录</button>
+        <button class="chip" data-cat="life">生活日常</button>
+        <button class="chip" data-cat="tech">科技观察</button>
+      </div>
+
+      <div class="vgrid" id="vgrid">
+        <article class="vcard" data-cat="city" data-title="城市夜色短片集">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频城市夜色短片集中的高楼灯光画面" loading="lazy">
+            <span class="dur">06:42</span>
+          </div>
+          <div class="body">
+            <span class="tag">城市影像</span>
+            <h3>城市夜色短片集：光影中的街头叙事</h3>
+            <p>跟随镜头穿过夜色街区，看灯光、行人与建筑如何共同构成一条完整的观看线索。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>128</b> 喜欢</button>
+              <span>城市影像</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="nature" data-title="山野清晨记录">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频自然记录栏目中的山野清晨云雾画面" loading="lazy">
+            <span class="dur">09:15</span>
+          </div>
+          <div class="body">
+            <span class="tag">自然记录</span>
+            <h3>山野清晨记录：雾散之前的二十分钟</h3>
+            <p>以固定机位等待光线变化，记录山脊、草坡与林间空气的细微层次，画面舒展安静。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>96</b> 喜欢</button>
+              <span>自然记录</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="life" data-title="一人厨房日常">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频生活日常内容中的厨房料理特写画面" loading="lazy">
+            <span class="dur">04:58</span>
+          </div>
+          <div class="body">
+            <span class="tag">生活日常</span>
+            <h3>一人厨房日常：三道简单菜的节奏</h3>
+            <p>从备菜到装盘，用稳定的镜头语言呈现普通一餐的完整过程，节奏轻快不拖沓。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>214</b> 喜欢</button>
+              <span>生活日常</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="tech" data-title="桌面工作流观察">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频科技观察栏目中的电路与设备细节画面" loading="lazy">
+            <span class="dur">07:30</span>
+          </div>
+          <div class="body">
+            <span class="tag">科技观察</span>
+            <h3>桌面工作流观察：设备背后的效率逻辑</h3>
+            <p>从线材整理到屏幕布局，梳理一套桌面工作环境的搭建思路，信息密度与画面兼顾。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>167</b> 喜欢</button>
+              <span>科技观察</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="city" data-title="地铁站的一天">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频城市影像中的地铁站人流画面" loading="lazy">
+            <span class="dur">11:06</span>
+          </div>
+          <div class="body">
+            <span class="tag">城市影像</span>
+            <h3>地铁站的一天：流动的城市切面</h3>
+            <p>早高峰到末班车，站点里的动线与表情被完整记录，是一部关于日常节奏的影像笔记。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>183</b> 喜欢</button>
+              <span>城市影像</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="nature" data-title="海岸线的风">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频自然记录栏目中的海岸线与浪花画面" loading="lazy">
+            <span class="dur">05:24</span>
+          </div>
+          <div class="body">
+            <span class="tag">自然记录</span>
+            <h3>海岸线的风：浪花、礁石与远景</h3>
+            <p>海风与潮汐形成天然的节奏感，镜头顺着海岸缓慢移动，适合放松时完整观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>142</b> 喜欢</button>
+              <span>自然记录</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="life" data-title="旧物整理计划">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频生活日常内容中的书桌与旧物整理画面" loading="lazy">
+            <span class="dur">08:12</span>
+          </div>
+          <div class="body">
+            <span class="tag">生活日常</span>
+            <h3>旧物整理计划：给房间留出呼吸感</h3>
+            <p>把积攒多年的物件逐一取舍，记录空间变化，也记录那些被重新想起的小故事。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>205</b> 喜欢</button>
+              <span>生活日常</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="tech" data-title="声音采集实录">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频科技观察栏目中的录音设备与声音采集画面" loading="lazy">
+            <span class="dur">06:03</span>
+          </div>
+          <div class="body">
+            <span class="tag">科技观察</span>
+            <h3>声音采集实录：把环境声带回房间</h3>
+            <p>从设备摆放到后期处理，展示环境声采集的基本流程，为影像创作者提供参考。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>88</b> 喜欢</button>
+              <span>科技观察</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="city" data-title="老城区的手艺铺">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="ssyy688com视频城市影像中的老城区手艺铺画面" loading="lazy">
+            <span class="dur">10:20</span>
+          </div>
+          <div class="body">
+            <span class="tag">城市影像</span>
+            <h3>老城区的手艺铺：一条街的慢时间</h3>
+            <p>镜头停在街角小铺，看手艺人完成一件物品的过程，也看城市更新中的旧街日常。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like><span>♡</span> <b>119</b> 喜欢</button>
+              <span>城市影像</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有匹配的内容，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="block alt-bg" id="about">
+    <div class="wrap two-col">
+      <div class="about-text">
+        <p class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px">ABOUT PLATFORM</p>
+        <h2 style="margin:.4rem 0 1rem">为什么选择 ssyy688com视频</h2>
+        <p>ssyy688com视频把「看得清楚」和「找得方便」放在同等位置。页面以简洁的视觉层级组织内容，分类、标签、时长与简介一目了然；播放页与内容页采用同一套信息结构，减少反复切换带来的节奏中断。</p>
+        <p>在内容组织上，平台使用主题标签而非杂乱堆叠，用户可以先通过筛选缩小范围，再通过简介判断是否值得完整观看。这种两层判断机制，让观看时间被更有效地使用。</p>
+        <ul class="about-list">
+          <li><span class="ico">清晰</span><span><b>以画质为先的内容标准</b><span>所有内容以清晰度为基本门槛，保证在大屏与小屏上都有可读细节。</span></span></li>
+          <li><span class="ico">有序</span><span><b>分类与标签双重组织</b><span>主题分类配合关键词检索，减少无效浏览，提升找片效率。</span></span></li>
+          <li><span class="ico">轻量</span><span><b>性能友好的页面结构</b><span>图片按需加载，布局以流式与网格为主，弱网环境下也能快速打开。</span></span></li>
+          <li><span class="ico">友好</span><span><b>多端一致的浏览节奏</b><span>移动端优先设计，桌面端自动扩展为多列网格，操作路径保持一致。</span></span></li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="ssyy688com视频平台使用场景：在笔记本与移动设备上浏览视频内容" loading="lazy">
+        <div class="badge-float">
+          <b>0.8s</b>
+          <span>页面首屏平均渲染时间</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据/资讯 -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Insights</p>
+        <h2>内容资讯与平台观察</h2>
+        <p>从选题结构、画质标准到浏览习惯，用简短的条目记录 ssyy688com视频的内容建设方向与近期变化。</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <p class="num">12</p>
+          <h3>分类栏目稳定运营</h3>
+          <p>城市、自然、生活、科技四大主线持续更新，栏目内按周整理主题合集。</p>
+        </article>
+        <article class="info-card">
+          <p class="num">4K</p>
+          <h3>画质适配方案</h3>
+          <p>针对不同网络条件自动匹配清晰度，优先保证播放连续性与细节表现。</p>
+        </article>
+        <article class="info-card">
+          <p class="num">68%</p>
+          <h3>移动端观看占比</h3>
+          <p>移动端访问成为主要场景，页面布局与操作热区据此持续优化。</p>
+        </article>
+        <article class="info-card">
+          <p class="num">15+</p>
+          <h3>每周新增内容</h3>
+          <p>保持稳定更新节奏，新增内容优先进入对应主题合集，方便集中浏览。</p>
+        </article>
+      </div>
+
+      <div class="timeline" style="margin-top:2.6rem">
+        <div class="tl-item">
+          <time>2026.11.28</time>
+          <h3>主题合集功能细化</h3>
+          <p>ssyy688com视频将城市影像与自然记录两个栏目的合集入口前置，用户可在首屏直接进入当期主题，减少检索步骤。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026.11.16</time>
+          <h3>播放页面结构优化</h3>
+          <p>简介与时长信息统一放在画面下方左侧，卡片列表与播放页采用一致的排版逻辑，浏览时视线移动更自然。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026.10.30</time>
+          <h3>图片加载策略调整</h3>
+          <p>列表封面统一启用懒加载与自适应尺寸，弱网环境下的首屏完成速度明显提升，滚动过程更顺畅。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026.10.09</time>
+          <h3>检索提示与筛选联动</h3>
+          <p>搜索与分类筛选支持组合使用，关键词命中即时反馈，无结果时给出明确的下一步建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看笔记 -->
+  <section class="block alt-bg" id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Watch Notes</p>
+        <h2>观看笔记与内容点评</h2>
+        <p>来自内容编辑组的观看笔记，记录每一类内容的结构亮点与适合的观看场景，帮助你更快判断是否值得打开。</p>
+      </div>
+      <div class="post-grid">
+        <article class="post">
+          <span class="ptag">城市影像 · 点评</span>
+          <h3>长镜头让城市有了呼吸感</h3>
+          <p>城市类内容如果只堆砌地标，容易变成流水账。ssyy688com视频更看重镜头的连续性：一个段落里，人物动线、周边声音和光线变化共同推进，观众不需要旁白也能读懂场景关系。这类内容适合在晚上用大屏完整观看，情绪传递更完整。</p>
+          <div class="ops">
+            <button class="mini" type="button" data-save>收藏笔记</button>
+            <button class="mini" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <span class="ptag">自然记录 · 解析</span>
+          <h3>固定机位的耐心，是自然类内容的底色</h3>
+          <p>自然记录并不依赖快速剪辑，而是以等待完成叙事。雾散、潮涨、光移，这些变化需要时间才能被看见。平台在筛选此类内容时，会优先保留完整段落，而不是只截取高光瞬间，让观看者能感受到时间的重量。</p>
+          <div class="ops">
+            <button class="mini" type="button" data-save>收藏笔记</button>
+            <button class="mini" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <span class="ptag">生活日常 · 介绍</span>
+          <h3>把普通一餐拍得好看，并不需要复杂技巧</h3>
+          <p>生活类内容的吸引力来自真实感。稳定的景别、干净的背景、适度的环境声，就能构成一段舒适的观看体验。ssyy688com视频在生活板块强调节奏轻快，避免过长的空镜，让日常细节保持可亲的密度。</p>
+          <div class="ops">
+            <button class="mini" type="button" data-save>收藏笔记</button>
+            <button class="mini" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <span class="ptag">科技观察 · 资讯</span>
+          <h3>工作流类内容的可复用价值</h3>
+          <p>设备与流程类内容的价值在于可复用。好的工作流视频会交代前提条件、取舍理由和实际效果，而不只是展示结果。平台在收录此类内容时，优先保留完整的搭建过程，方便观看者按自己的场景调整。</p>
+          <div class="ops">
+            <button class="mini" type="button" data-save>收藏笔记</button>
+            <button class="mini" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于 ssyy688com视频 的常见问题</h2>
+        <p>集中回答与内容浏览、筛选使用相关的常见疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ssyy688com视频的内容是如何分类的？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>平台以城市影像、自然记录、生活日常、科技观察四条主线组织内容，并在每条主线内使用标签标注具体主题。用户可以在内容精选区按分类筛选，也可以直接使用顶部搜索框检索关键词。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有找到想要的内容怎么办？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>建议先切换分类标签缩小范围，再尝试更换更短的关键词。如果搜索结果为空，页面会给出提示，你可以清空搜索词后重新浏览全部精选内容。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端和桌面端的体验有什么不同？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>两者的信息结构一致，区别主要在排版：移动端为单列卡片与折叠导航，桌面端扩展为多列网格并常驻导航。收藏、点赞等操作在两端都会即时反馈状态变化。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么内容卡片上标注了时长？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>时长是观看决策的重要参考。标注时长可以帮助你按可用时间挑选内容，减少中途中断带来的体验损耗，也能让短时段的浏览更有目的性。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何分享喜欢的内容给朋友？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>观看笔记区域提供复制链接按钮，点击后链接会写入剪贴板并给出提示，你可以直接粘贴给朋友。后续平台还会补充更多便捷的分享方式。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台是否持续更新内容？<span class="fx">＋</span></button>
+          <div class="faq-a"><div>是的。ssyy688com视频保持每周约十五档内容的更新节奏，新增内容会优先进入对应主题合集，并在内容资讯区同步记录重要的结构调整。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入 ssyy688com视频 的内容共建</h2>
+          <p>如果你有关于城市、自然、生活或科技的影像作品，欢迎通过投稿入口与我们联系。请提供内容主题、时长与简要说明，我们会根据栏目定位进行评估，并在合适的位置安排展示。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-ghost" type="button" id="submitBtn">进入投稿入口</button>
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>ssyy688com视频</h4>
+        <p>以清晰度为基本门槛、以分类与标签组织内容的高清视频聚合平台，致力于让每一次打开都有明确的观看理由。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">内容精选</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#news">内容资讯</a></li>
+          <li><a href="#review">观看笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>城市影像与街区记录</li>
+          <li>自然风光与时间变化</li>
+          <li>生活日常与空间整理</li>
+          <li>科技观察与工作流</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ssyy688com视频 · 内容聚合与观看体验平台</span>
+      <div class="foot-tools">
+        <button type="button" data-copy>复制本站链接</button>
+        <button type="button" id="reportBtn">问题反馈</button>
+        <button type="button" id="topBtn">回到顶部</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+    <div class="modal-ops">
+      <button class="mini" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "ssyy688com视频",
+      "url": "https://www.ssyy688com-video.example/",
+      "description": "ssyy688com视频是专注高清内容聚合与分类浏览的视频平台，提供主题筛选与观看笔记。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ssyy688com-video.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "ssyy688com视频",
+      "url": "https://www.ssyy688com-video.example/",
+      "description": "ssyy688com视频品牌官方站点，提供城市、自然、生活、科技主题的高清视频内容浏览。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#vgrid .vcard');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(kw){
+    var q = (kw || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + card.textContent;
+      var okCat = activeCat === 'all' || cat === activeCat;
+      var okKw = !q || title.toLowerCase().indexOf(q) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter(document.getElementById('searchInput').value);
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var input = document.getElementById('searchInput');
+  var tip = document.getElementById('searchTip');
+  function doSearch(){
+    var kw = input.value.trim();
+    applyFilter(kw);
+    if(kw){
+      var count = 0;
+      cards.forEach(function(c){
+        if(c.style.display !== 'none') count++;
+      });
+      tip.textContent = '「' + kw + '」匹配到 ' + count + ' 条内容';
+      tip.style.display = 'block';
+    } else {
+      tip.style.display = 'none';
+      applyFilter('');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){ tip.style.display='none'; applyFilter(''); }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.querySelector('span').textContent = on ? '♥' : '♡';
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏 ✓' : '收藏笔记';
+      toast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, fallback);
+      } else { fallback(); }
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'ssyy688com视频', text:'高清内容聚合与观看体验平台', url:url})
+        .then(function(){ toast('已唤起系统分享'); })
+        .catch(function(){ toast('已取消分享，可复制本站链接分享'); });
+    } else {
+      toast('可点击页脚「复制本站链接」分享给朋友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p>请填写内容基本信息，我们会按栏目定位进行评估与联系。</p>' +
+      '<div class="field">' +
+      '<input id="subTitle" type="text" placeholder="内容标题，如：清晨街区的十分钟" aria-label="内容标题">' +
+      '<textarea id="subDesc" rows="3" placeholder="简要说明主题、时长与拍摄思路" aria-label="内容说明"></textarea>' +
+      '</div>' +
+      '<div class="modal-ops"><button class="btn btn-primary" type="button" id="subSend">提交</button></div>');
+    document.getElementById('subSend').addEventListener('click', function(){
+      var t = document.getElementById('subTitle').value.trim();
+      if(!t){ toast('请先填写内容标题'); return; }
+      closeModal();
+      toast('已收到投稿信息，编辑组会尽快评估');
+    });
+  });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈',
+      '<p>如遇到页面异常、内容描述不符或其他问题，请简要说明。</p>' +
+      '<div class="field">' +
+      '<textarea id="reportText" rows="4" placeholder="描述你遇到的问题" aria-label="问题描述"></textarea>' +
+      '</div>' +
+      '<div class="modal-ops"><button class="btn btn-primary" type="button" id="reportSend">提交反馈</button></div>');
+    document.getElementById('reportSend').addEventListener('click', function(){
+      var v = document.getElementById('reportText').value.trim();
+      if(!v){ toast('请填写问题描述'); return; }
+      closeModal();
+      toast('反馈已提交，感谢你的帮助');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  function backTop(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  }
+  toTop.addEventListener('click', backTop);
+  document.getElementById('topBtn').addEventListener('click', backTop);
+
+  /* 初始筛选 */
+  applyFilter('');
+})();
+</script>
+</body>
+</html>
